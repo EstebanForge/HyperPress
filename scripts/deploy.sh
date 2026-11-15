@@ -83,7 +83,12 @@ else
     cd "$GITPATH"
     echo -n "Enter a commit message for this new version: "
     read -r COMMITMSG
-    git commit -am "$COMMITMSG"
+    # Release commits (chore(release): X.Y.Z) land before deploy, so the tree may already be clean; commit -am only sweeps late vendor-manifest churn.
+    if [[ -n "$(git status --porcelain --untracked-files=no)" ]]; then
+        git commit -am "$COMMITMSG"
+    else
+        echo "Working tree clean, nothing to commit. Proceeding to tag..."
+    fi
 
     echo "Tagging new version in git"
     git tag -a "$PLUGINVERSION" -m "Tagging version $PLUGINVERSION"
@@ -119,10 +124,10 @@ git checkout-index -a -f --prefix="$SVNPATH/trunk/" || exit 1
 # GEMINI.md is an AGENTS.md symlink in the libs: stripping AGENTS.md alone
 # would leave a dangling symlink in the zip. datastar-php rides along for
 # its examples/ (missing dirs are rm no-ops).
-for pkg in hyperfields hyperpress-core hyperblocks starfederation/datastar-php; do
+for pkg in estebanforge/hyperfields estebanforge/hyperpress-core estebanforge/hyperblocks starfederation/datastar-php; do
     base="$SVNPATH/trunk/vendor/$pkg"
     for dev in tests examples .ci scripts coverage-html AGENTS.md CLAUDE.md GEMINI.md; do
-        rm -rf "$base/$dev"
+        rm -rf "${base:?}/$dev"
     done
 done
 
