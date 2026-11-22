@@ -354,12 +354,12 @@
         },
         {
             "name": "estebanforge/hyperpress-core",
-            "version": "1.6.8",
-            "version_normalized": "1.6.8.0",
+            "version": "1.6.9",
+            "version_normalized": "1.6.9.0",
             "dist": {
                 "type": "path",
                 "url": "../HyperPress-Core",
-                "reference": "1523a64efc8bdb14ea479a78c367ecaa484372a9"
+                "reference": "957b087649df7ba7a6bcd4f11c6f2e6d0099bb81"
             },
             "require": {
                 "estebanforge/hyperblocks": "*",

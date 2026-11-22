@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.6.8] - 2026-11-22
+
+### Changed
+- **Vendored HyperPress-Core 1.6.9.** Updates bundled frontend libraries and optional jsDelivr CDN pins: htmx 4.0.2 (core and 4.x extensions, up from 4.0.0), Alpine.js 3.17.5 (up from 3.17.4), and Hyperscript 0.9.94 (up from 0.9.93). Datastar remains at 1.0.5 and htmx 2.x remains at 2.0.11. No adapter API changes.
+
 ## [3.6.7] - 2026-11-09
 
 ### Changed

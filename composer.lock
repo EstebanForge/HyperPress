@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "54b952fbaca6359a20574d92ea6ff4f6",
+    "content-hash": "3748960b4835ac02460c5699b9d9733d",
     "packages": [
         {
             "name": "composer/installers",
@@ -352,11 +352,11 @@
         },
         {
             "name": "estebanforge/hyperpress-core",
-            "version": "1.6.8",
+            "version": "1.6.9",
             "dist": {
                 "type": "path",
                 "url": "../HyperPress-Core",
-                "reference": "1523a64efc8bdb14ea479a78c367ecaa484372a9"
+                "reference": "957b087649df7ba7a6bcd4f11c6f2e6d0099bb81"
             },
             "require": {
                 "estebanforge/hyperblocks": "*",

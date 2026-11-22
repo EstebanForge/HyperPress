@@ -237,16 +237,16 @@ class Main
             // serve the wrong line. Existing 'htmx'/'htmx_extensions' keys
             // above ARE the 2.x line and stay untouched for consumers.
             'htmx4' => [
-                'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/htmx.min.js',
-                'version' => '4.0.0',
+                'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/htmx.min.js',
+                'version' => '4.0.2',
             ],
             'hyperscript' => [
-                'url' => 'https://cdn.jsdelivr.net/npm/hyperscript.org@0.9.93/dist/_hyperscript.min.js',
-                'version' => '0.9.93',
+                'url' => 'https://cdn.jsdelivr.net/npm/hyperscript.org@0.9.94/dist/_hyperscript.min.js',
+                'version' => '0.9.94',
             ],
             'alpinejs' => [
-                'url' => 'https://cdn.jsdelivr.net/npm/alpinejs@3.17.4/dist/cdn.min.js',
-                'version' => '3.17.4',
+                'url' => 'https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js',
+                'version' => '3.17.5',
             ],
             'alpine_ajax' => [
                 'url' => 'https://cdn.jsdelivr.net/npm/@imacrayon/alpine-ajax@0.12.7/dist/cdn.min.js',
@@ -355,72 +355,72 @@ class Main
             // htmx.org@4.0.0 npm tarball.
             'htmx4_extensions' => [
                 'hx-live' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-live.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-live.min.js',
+                    'version' => '4.0.2',
                 ],
                 'htmx-2-compat' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/htmx-2-compat.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/htmx-2-compat.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-sse' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-sse.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-sse.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-ws' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-ws.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-ws.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-multipart' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-multipart.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-multipart.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-head' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-head.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-head.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-pending' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-pending.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-pending.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-preload' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-preload.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-preload.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-prompt' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-prompt.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-prompt.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-csp' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-csp.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-csp.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-history-cache' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-history-cache.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-history-cache.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-download' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-download.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-download.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-alpine-compat' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-alpine-compat.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-alpine-compat.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-targets' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-targets.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-targets.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-upsert' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-upsert.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-upsert.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-ptag' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-ptag.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-ptag.min.js',
+                    'version' => '4.0.2',
                 ],
                 'hx-browser-indicator' => [
-                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.0/dist/ext/hx-browser-indicator.min.js',
-                    'version' => '4.0.0',
+                    'url' => 'https://cdn.jsdelivr.net/npm/htmx.org@4.0.2/dist/ext/hx-browser-indicator.min.js',
+                    'version' => '4.0.2',
                 ],
             ],
         ];
