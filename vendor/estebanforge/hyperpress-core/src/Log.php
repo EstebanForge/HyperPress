@@ -8,6 +8,9 @@ namespace HyperPress;
  */
 class Log
 {
+    /** Days a daily log file survives before prune_old_logs deletes it. */
+    public const DEFAULT_RETENTION_DAYS = 30;
+
     public const LOG_LEVEL_DEBUG = 'debug';
     public const LOG_LEVEL_INFO = 'info';
     public const LOG_LEVEL_WARNING = 'warning';
@@ -16,6 +19,13 @@ class Log
 
     private static bool $logDirSetupDone = false;
     private static ?string $logBaseDir = null;
+    private static ?string $lastPruneYmd = null;
+
+    /**
+     * Matches only files this class wrote: <source>-<Y-m-d>-<32 hex>.log.
+     * Anything else in the directory must survive the prune.
+     */
+    private const LOG_FILE_PATTERN = '/-(\d{4}-\d{2}-\d{2})-[0-9a-f]{32}\.log$/';
 
     /**
      * Registers a handler to catch and log fatal errors.
@@ -79,6 +89,12 @@ class Log
                 return false;
             }
             self::$logDirSetupDone = true;
+
+            $today = date('Y-m-d');
+            if (self::$lastPruneYmd !== $today) {
+                self::$lastPruneYmd = $today;
+                self::prune_old_logs();
+            }
         }
 
         $source = sanitize_file_name($context['source'] ?? 'hyperpress-plugin');
@@ -109,6 +125,49 @@ class Log
         }
 
         return true;
+    }
+
+    /**
+     * Deletes daily log files dated more than the retention days ago.
+     *
+     * @param int|null    $retention_days Defaults to DEFAULT_RETENTION_DAYS via the
+     *                                 hyperpress_log_retention_days filter; 0 disables.
+     * @param string|null $dir            Log directory override (tests); defaults to the configured base dir.
+     * @return int Number of files deleted.
+     */
+    public static function prune_old_logs(?int $retention_days = null, ?string $dir = null): int
+    {
+        $dir ??= self::$logBaseDir;
+        if ($dir === null || !is_dir($dir)) {
+            return 0;
+        }
+
+        if ($retention_days === null) {
+            $retention_days = (int) apply_filters('hyperpress_log_retention_days', self::DEFAULT_RETENTION_DAYS);
+        }
+        if ($retention_days <= 0) {
+            return 0;
+        }
+
+        // Midnight-based cutoff: file dates parse to midnight, and a raw
+        // '-N days' offset would carry the current clock time into the edge case.
+        $today = strtotime('today');
+        $cutoff = $today === false ? false : strtotime("-{$retention_days} days", $today);
+        if ($cutoff === false) {
+            return 0;
+        }
+
+        $deleted = 0;
+        foreach (glob($dir . '/*.log') ?: [] as $path) {
+            if (!preg_match(self::LOG_FILE_PATTERN, basename($path), $m)) {
+                continue;
+            }
+            if (strtotime($m[1]) < $cutoff && @unlink($path)) {
+                $deleted++;
+            }
+        }
+
+        return $deleted;
     }
 
     /**

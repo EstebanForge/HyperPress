@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'estebanforge/hyperpress',
-        'pretty_version' => '3.6.8',
-        'version' => '3.6.8.0',
+        'pretty_version' => '3.6.9',
+        'version' => '3.6.9.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -38,8 +38,8 @@
             'dev_requirement' => false,
         ),
         'estebanforge/hyperpress' => array(
-            'pretty_version' => '3.6.8',
-            'version' => '3.6.8.0',
+            'pretty_version' => '3.6.9',
+            'version' => '3.6.9.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
@@ -47,9 +47,9 @@
             'dev_requirement' => false,
         ),
         'estebanforge/hyperpress-core' => array(
-            'pretty_version' => '1.6.9',
-            'version' => '1.6.9.0',
-            'reference' => '957b087649df7ba7a6bcd4f11c6f2e6d0099bb81',
+            'pretty_version' => '1.6.10',
+            'version' => '1.6.10.0',
+            'reference' => '177caabc3bf487763c0884816912523def1d637e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../estebanforge/hyperpress-core',
             'aliases' => array(),

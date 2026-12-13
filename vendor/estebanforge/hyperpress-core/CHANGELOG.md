@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.6.10] - 2026-12-13
+
+### Added
+- **Log retention.** Daily `hyperpress-logs` files older than 30 days are pruned (once per day, on the first log write). Default is filterable via `hyperpress_log_retention_days`; `0` disables. Previously daily files accumulated forever under `WP_DEBUG`.
+
 ## [1.6.9] - 2026-11-22
 
 ### Changed

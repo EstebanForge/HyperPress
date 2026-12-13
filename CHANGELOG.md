@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.6.9] - 2026-12-13
+
+### Added
+- **Vendored HyperPress-Core 1.6.10.** Adds log retention: daily `hyperpress-logs` files older than 30 days are pruned once per day on the first log write; the default is filterable via `hyperpress_log_retention_days` and `0` disables. No adapter API changes.
+
 ## [3.6.8] - 2026-11-22
 
 ### Changed
